@@ -1,0 +1,81 @@
+#include<stdio.h>
+void main(){
+    int c;
+    char a[6];
+    int b;
+    printf("enter the name: ");
+    scanf("%s",a);
+    printf("enter the password: ");
+    scanf("%d",&b);
+    if(a[0]=='v'&&a[1]=='e'&&a[2]=='t'&&a[3]=='r'&&a[4]=='i'&&b==1234){
+        printf("sucessfully logined\n");
+        printf("        patients details     \n");
+        int q;
+        printf("enter the patient id :");
+        scanf("%d",&q);
+        char w[100];
+        printf("patient name :");
+        scanf("%s",w);
+        int e;
+        printf("patient age:");
+        scanf("%d",&e);
+        char r[100];
+        printf("enter the disease: ");
+        scanf("%s",r);
+        char t[100];
+        printf("enter the doctor name:" );
+        scanf("%s",t);
+        int y;
+        printf("enter the room number: ");
+        scanf("%d",&y);
+        int u;
+        printf("    doctor selection  ");
+        
+        printf("1.kumar brain");
+        printf("2.arjun heart");
+        printf("3.raju kidney");
+        scanf("%d enter the number what doctor you want",&u);
+        switch(u){
+            case 1:
+            printf("doctor id:102\n");
+            printf("doctor name: kumar\n");
+            printf("department : brain\n");
+            printf("exprince : 10\n");
+            int o=1000;
+            printf("fees :%d",o);
+            break;
+            case 2:
+            printf("doctor id:103\n");
+            printf("doctor name: arjun\n");
+            printf("department : heart\n");
+            printf("exprince : 8\n");
+            int p=1200; 
+            printf("fees %d",p);
+            break;
+            case 3:
+            printf("doctor id:104\n");
+            printf("doctor name: raju\n");
+            printf("department : kideny\n");
+            printf("exprince : 11\n");
+            int s=1500;
+            printf("fees%d ",s);
+            break;
+            default:
+            printf("these are the dactors are avalible");
+        }
+            printf("--------billing--------\n");
+            int z;
+            printf("enter the bed fees\n ");
+            scanf("%d ",&z);
+            int l;
+            printf("enter the doctor fees\n ");
+            scanf("%d ",&l);
+            int m;
+            printf("management fees\n ");
+            scanf("%d ",&m);
+            printf("total amount :%d ",z+l+m);
+
+    }else{
+        printf("invalid user name or password");
+    }
+}
